@@ -419,7 +419,7 @@ const translations = {
   },
   en: {
     meta: {
-      indexTitle: "SafeTube — more content you want, fewer unwanted recommendations",
+      indexTitle: "SafeTube — more Ukrainian content, fewer unwanted recommendations",
       indexDescription:
         "SafeTube is an independent Android app for a more comfortable video experience with local filtering of Russian-language videos and Shorts.",
       privacyTitle: "Privacy Policy — SafeTube",
@@ -457,7 +457,7 @@ const translations = {
       home: "Home",
     },
     hero: {
-      title: "More content you want. Fewer unwanted recommendations.",
+      title: "More Ukrainian content. Fewer unwanted recommendations.",
       description:
         "SafeTube helps hide Russian-language videos and Shorts while keeping video discovery simple and familiar.",
       ctaPrimary: "Get it on Google Play",

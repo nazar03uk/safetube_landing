@@ -64,7 +64,7 @@ def make_og_image(source: Image.Image) -> Image.Image:
     img.paste(logo, (96, (h - 220) // 2), logo)
 
     draw.text((360, 210), "SafeTube", fill=(255, 255, 255))
-    draw.text((360, 290), "More content you want.", fill=(255, 210, 63))
+    draw.text((360, 290), "More Ukrainian content.", fill=(255, 210, 63))
     draw.text((360, 340), "Fewer unwanted recommendations.", fill=(255, 255, 255))
     draw.text((360, 430), "safetube.dev", fill=(180, 190, 220))
 
