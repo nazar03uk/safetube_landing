@@ -54,6 +54,8 @@ const translations = {
       subtitle: "Локальна фільтрація, яка допомагає зосередитися на контенті, який вам цікавий.",
       disclaimer:
         "Автоматичне визначення мови може іноді помилятися, особливо для коротких назв, змішаних мов або відео без достатньої текстової інформації.",
+      adNotice:
+        "SafeTube не блокує рекламу YouTube. Рекламні вставки відображаються відповідно до роботи YouTube. Застосунок не використовує блокувальники реклами та не обходить механізми монетизації.",
       items: [
         {
           title: "Фільтрація відео",
@@ -230,6 +232,7 @@ const translations = {
           paragraphs: [
             "Коли YouTube завантажується у WebView SafeTube, Google і YouTube можуть отримувати та обробляти IP-адресу, інформацію про пристрій і браузер, cookies, онлайн-ідентифікатори та інші технічні ідентифікатори, інформацію про обліковий запис, пошукові запити, історію переглядів та взаємодію з контентом YouTube.",
             "Ця обробка здійснюється Google і YouTube відповідно до <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Політики конфіденційності Google</a>, <a href=\"https://www.youtube.com/t/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Умов використання YouTube</a> та налаштувань облікового запису. SafeTube не контролює сервери YouTube, рекламні системи, дані облікового запису чи алгоритми рекомендацій.",
+            "SafeTube не керує показом або персоналізацією реклами YouTube. Це визначається самим стороннім сервісом відповідно до його політик.",
             "SafeTube не змінює серверні алгоритми YouTube; він локально змінює відображення доступного вам інтерфейсу.",
           ],
         },
@@ -335,75 +338,81 @@ const translations = {
           ],
         },
         {
-          title: "4. Право на використання",
+          title: "4. Реклама та монетизація",
+          paragraphs: [
+            "SafeTube не блокує, не приховує і не пропускає рекламу YouTube. Застосунок не використовує блокувальники реклами та не обходить платні функції, технічні обмеження або механізми монетизації сторонніх сервісів.",
+          ],
+        },
+        {
+          title: "5. Право на використання",
           paragraphs: [
             "Користувачу надається обмежене, невиключне, відкличне право використовувати SafeTube лише відповідно до цих Умов.",
           ],
         },
         {
-          title: "5. Дозволене використання",
+          title: "6. Дозволене використання",
           paragraphs: [
             "Ви можете використовувати SafeTube для особистого перегляду відеоконтенту відповідно до чинного законодавства та умов сторонніх сервісів.",
           ],
         },
         {
-          title: "6. Заборонене використання",
+          title: "7. Заборонене використання",
           paragraphs: [
             "Заборонено використовувати SafeTube для порушення законів, зловживання роботою застосунку, обходу технічних обмежень або порушення прав третіх осіб.",
           ],
         },
         {
-          title: "7. Автоматична фільтрація та можливі помилки",
+          title: "8. Автоматична фільтрація та можливі помилки",
           paragraphs: [
             "Рішення фільтрації автоматизовані і можуть бути неточними. SafeTube не гарантує повне приховування або пропуск усього небажаного контенту.",
           ],
         },
         {
-          title: "8. Сторонній контент і сторонні сервіси",
+          title: "9. Сторонній контент і сторонні сервіси",
           paragraphs: [
             "Увесь відеоконтент, який відображається через SafeTube, надається сторонніми сервісами (зокрема YouTube). SafeTube не створює, не редагує та не контролює цей контент.",
             "Зовнішні посилання (email, підтримка розробника) відкриваються лише за вашим вибором.",
           ],
         },
         {
-          title: "9. Інтелектуальна власність",
+          title: "10. Інтелектуальна власність",
           paragraphs: [
             "SafeTube, його дизайн і код належать розробникам SafeTube, якщо не зазначено інше. Торгові марки третіх осіб належать їхнім власникам.",
           ],
         },
         {
-          title: "10. Відсутність гарантії безперервної роботи",
+          title: "11. Відсутність гарантії безперервної роботи",
           paragraphs: [
             "SafeTube надається «як є». Ми не гарантуємо безперервну роботу застосунку, доступність сторонніх сервісів або відсутність помилок під час роботи функцій фільтрації.",
           ],
         },
         {
-          title: "11. Обмеження відповідальності",
+          title: "12. Обмеження відповідальності",
           paragraphs: [
             "У межах, дозволених чинним законодавством, розробники SafeTube не несуть відповідальності за будь-які непрямі, випадкові, спеціальні або похідні збитки, пов'язані з використанням або неможливістю використання застосунку.",
           ],
         },
         {
-          title: "12. Зміни функціональності",
+          title: "13. Зміни функціональності",
           paragraphs: [
             "Ми можемо змінювати, додавати або прибирати функції SafeTube без попереднього повідомлення.",
           ],
         },
         {
-          title: "13. Припинення підтримки",
+          title: "14. Припинення підтримки",
           paragraphs: [
             "Ми можемо припинити підтримку або публікацію SafeTube у будь-який час.",
           ],
         },
         {
-          title: "14. Зміни до умов",
+          title: "15. Зміни до умов",
           paragraphs: [
             "Ми можемо оновлювати ці Умови використання. Оновлена редакція набирає чинності з моменту її публікації на сайті SafeTube.",
             "Актуальна версія завжди доступна на <a href=\"https://safetube.dev/terms.html\">safetube.dev/terms.html</a>.",
           ],
         },
         {
-          title: "15. Контактна інформація",
+          title: "16. Контактна інформація",
           paragraphs: [
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Support\">safetubeua@gmail.com</a>",
             "Вебсайт: <a href=\"https://safetube.dev\">safetube.dev</a>",
@@ -469,6 +478,8 @@ const translations = {
       subtitle: "Local filtering that helps you focus on content that matters to you.",
       disclaimer:
         "Automatic language detection may occasionally be inaccurate, especially for short titles, mixed-language content, or videos with limited textual information.",
+      adNotice:
+        "SafeTube does not block YouTube ads. Ad placements are displayed according to how YouTube operates. The app does not use ad blockers and does not bypass monetization mechanisms.",
       items: [
         {
           title: "Video filtering",
@@ -645,6 +656,7 @@ const translations = {
           paragraphs: [
             "When YouTube is loaded inside SafeTube's WebView, Google and YouTube may receive and process your IP address, device and browser information, cookies, online identifiers and other technical identifiers, account information, search queries, viewing activity, and interactions with YouTube content.",
             "This processing is performed by Google and YouTube under the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google Privacy Policy</a>, <a href=\"https://www.youtube.com/t/terms\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Terms of Service</a>, and your account settings. SafeTube does not control YouTube's servers, advertising systems, account data, or recommendation algorithms.",
+            "SafeTube does not control the display or personalization of YouTube ads. This is determined by the third-party service itself in accordance with its policies.",
             "SafeTube does not modify YouTube's server-side algorithms; it only changes how available interface content is displayed locally.",
           ],
         },
@@ -750,75 +762,81 @@ const translations = {
           ],
         },
         {
-          title: "4. Right to use",
+          title: "4. Advertising and monetization",
+          paragraphs: [
+            "SafeTube does not block, hide, or skip YouTube ads. The app does not use ad blockers and does not bypass paid features, technical restrictions, or monetization mechanisms of third-party services.",
+          ],
+        },
+        {
+          title: "5. Right to use",
           paragraphs: [
             "You are granted a limited, non-exclusive, revocable right to use SafeTube only in accordance with these Terms.",
           ],
         },
         {
-          title: "5. Permitted use",
+          title: "6. Permitted use",
           paragraphs: [
             "You may use SafeTube for personal video browsing in compliance with applicable laws and third-party service terms.",
           ],
         },
         {
-          title: "6. Prohibited use",
+          title: "7. Prohibited use",
           paragraphs: [
             "You may not use SafeTube to break laws, misuse the app, bypass technical limits, or infringe third-party rights.",
           ],
         },
         {
-          title: "7. Automated filtering and possible errors",
+          title: "8. Automated filtering and possible errors",
           paragraphs: [
             "Filtering decisions are automated and may be inaccurate. SafeTube does not guarantee complete hiding or skipping of all unwanted content.",
           ],
         },
         {
-          title: "8. Third-party content and services",
+          title: "9. Third-party content and services",
           paragraphs: [
             "All video content displayed through SafeTube is provided by third-party services (including YouTube). SafeTube does not create, edit, or control that content.",
             "External links (email, developer support) open only when you choose them.",
           ],
         },
         {
-          title: "9. Intellectual property",
+          title: "10. Intellectual property",
           paragraphs: [
             "SafeTube, its design, and code belong to the SafeTube developers unless otherwise stated. Third-party trademarks belong to their owners.",
           ],
         },
         {
-          title: "10. No uptime guarantee",
+          title: "11. No uptime guarantee",
           paragraphs: [
             "SafeTube is provided \"as is\". We do not guarantee uninterrupted app operation, availability of third-party services, or error-free filtering features.",
           ],
         },
         {
-          title: "11. Limitation of liability",
+          title: "12. Limitation of liability",
           paragraphs: [
             "To the extent permitted by applicable law, the developers of SafeTube are not liable for any indirect, incidental, special, or consequential damages related to the use of or inability to use the app.",
           ],
         },
         {
-          title: "12. Changes to functionality",
+          title: "13. Changes to functionality",
           paragraphs: [
             "We may change, add, or remove SafeTube features without prior notice.",
           ],
         },
         {
-          title: "13. End of support",
+          title: "14. End of support",
           paragraphs: [
             "We may stop supporting or distributing SafeTube at any time.",
           ],
         },
         {
-          title: "14. Changes to these terms",
+          title: "15. Changes to these terms",
           paragraphs: [
             "We may update these Terms of Use. The updated version takes effect when it is published on the SafeTube website.",
             "The current version is always available at <a href=\"https://safetube.dev/terms.html\">safetube.dev/terms.html</a>.",
           ],
         },
         {
-          title: "15. Contact information",
+          title: "16. Contact information",
           paragraphs: [
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Support\">safetubeua@gmail.com</a>",
             "Website: <a href=\"https://safetube.dev\">safetube.dev</a>",
