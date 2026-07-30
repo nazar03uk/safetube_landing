@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" data-page="notFound">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found — SafeTube</title>
+    <meta name="description" content="The requested page does not exist on safetube.dev." />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="assets/images/favicon.webp" type="image/webp" sizes="48x48" />
+    <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.webp" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      (function () {
+        var key = "safetube_language";
+        var lang = "en";
+        try {
+          var stored = localStorage.getItem(key);
+          if (stored === "uk" || stored === "en") {
+            lang = stored;
+          } else {
+            var preferred =
+              navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || "en"];
+            for (var i = 0; i < preferred.length; i += 1) {
+              var code = String(preferred[i] || "").toLowerCase();
+              if (code.indexOf("uk") === 0 || code.indexOf("ru") === 0) {
+                lang = "uk";
+                break;
+              }
+            }
+          }
+        } catch (error) {
+          lang = "en";
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.setAttribute("data-lang", lang);
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <img class="brand__logo" src="assets/images/logo.webp" width="96" height="96" alt="SafeTube logo" data-i18n-alt="a11y.logoAlt" />
+          <span>SafeTube</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="a11y.mainNav">
+          <a href="index.html#features" data-i18n="navigation.features">Features</a>
+          <a href="index.html#how-it-works" data-i18n="navigation.howItWorks">How it works</a>
+          <a href="privacy.html" data-i18n="navigation.privacy">Privacy</a>
+          <a href="index.html#faq" data-i18n="navigation.faq">FAQ</a>
+          <a href="contact.html" data-i18n="navigation.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.languageSwitcher">
+            <button class="lang-switch__btn" type="button" data-lang="uk" aria-pressed="false" data-i18n-aria="a11y.languageUk">UA</button>
+            <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="true" data-i18n-aria="a11y.languageEn">EN</button>
+          </div>
+          <a class="btn btn--primary header-download" href="#" data-play-store data-i18n="hero.ctaPrimary">Get it on Google Play</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Menu"
+            data-i18n-aria="a11y.mobileMenu"
+          >
+            <span class="menu-toggle__bars" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation" data-i18n-aria="a11y.mainNav">
+      <div class="mobile-nav__panel">
+        <a href="index.html#features" data-i18n="navigation.features">Features</a>
+        <a href="index.html#how-it-works" data-i18n="navigation.howItWorks">How it works</a>
+        <a href="privacy.html" data-i18n="navigation.privacy">Privacy</a>
+        <a href="index.html#faq" data-i18n="navigation.faq">FAQ</a>
+        <a href="contact.html" data-i18n="navigation.contact">Contact</a>
+        <a href="#" data-play-store data-play-store-label data-i18n="hero.ctaPrimary">Get it on Google Play</a>
+      </div>
+    </nav>
+
+    <main id="main-content" class="container not-found">
+      <section>
+        <h1 data-i18n="notFound.title">Page not found</h1>
+        <p data-i18n="notFound.text">Sorry, the address you requested does not exist.</p>
+        <p style="margin-top: 24px">
+          <a class="btn btn--primary" href="index.html" data-i18n="notFound.cta">Back to home</a>
+        </p>
+      </section>
+    </main>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/init-lang.js"></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

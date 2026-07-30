@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en" data-page="index">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SafeTube — more content you want, fewer unwanted recommendations</title>
+    <meta
+      name="description"
+      content="SafeTube is an independent Android app for a more comfortable video experience with local filtering of Russian-language videos and Shorts."
+    />
+    <link rel="canonical" href="https://safetube.dev/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://safetube.dev/" />
+    <meta property="og:title" content="SafeTube — more content you want, fewer unwanted recommendations" />
+    <meta
+      property="og:description"
+      content="SafeTube is an independent Android app for a more comfortable video experience with local filtering of Russian-language videos and Shorts."
+    />
+    <meta property="og:image" content="https://safetube.dev/assets/images/og-image.webp" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SafeTube — more content you want, fewer unwanted recommendations" />
+    <meta
+      name="twitter:description"
+      content="SafeTube is an independent Android app for a more comfortable video experience with local filtering of Russian-language videos and Shorts."
+    />
+    <meta name="twitter:image" content="https://safetube.dev/assets/images/og-image.webp" />
+    <meta name="theme-color" content="#1e4fd6" />
+    <link rel="icon" href="assets/images/favicon.webp" type="image/webp" sizes="48x48" />
+    <link rel="icon" href="assets/images/favicon.png" type="image/png" sizes="32x32" />
+    <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.webp" />
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="preload" href="assets/images/hero-screenshot.webp" as="image" type="image/webp" />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script>
+      (function () {
+        var key = "safetube_language";
+        var lang = "en";
+        try {
+          var stored = localStorage.getItem(key);
+          if (stored === "uk" || stored === "en") {
+            lang = stored;
+          } else {
+            var preferred =
+              navigator.languages && navigator.languages.length
+                ? navigator.languages
+                : [navigator.language || "en"];
+            for (var i = 0; i < preferred.length; i += 1) {
+              var code = String(preferred[i] || "").toLowerCase();
+              if (code.indexOf("uk") === 0 || code.indexOf("ru") === 0) {
+                lang = "uk";
+                break;
+              }
+            }
+          }
+        } catch (error) {
+          lang = "en";
+        }
+        document.documentElement.lang = lang;
+        document.documentElement.setAttribute("data-lang", lang);
+      })();
+    </script>
+    <script type="application/ld+json" id="json-ld-app"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="a11y.skipLink">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="index.html">
+          <img
+            class="brand__logo"
+            src="assets/images/logo.webp"
+            width="96"
+            height="96"
+            alt="SafeTube logo"
+            data-i18n-alt="a11y.logoAlt"
+          />
+          <span>SafeTube</span>
+        </a>
+
+        <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="a11y.mainNav">
+          <a href="#features" data-nav-link data-i18n="navigation.features">Features</a>
+          <a href="#how-it-works" data-nav-link data-i18n="navigation.howItWorks">How it works</a>
+          <a href="#privacy-preview" data-nav-link data-i18n="navigation.privacy">Privacy</a>
+          <a href="#faq" data-nav-link data-i18n="navigation.faq">FAQ</a>
+          <a href="contact.html" data-i18n="navigation.contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switch" role="group" aria-label="Language switcher" data-i18n-aria="a11y.languageSwitcher">
+            <button class="lang-switch__btn" type="button" data-lang="uk" aria-pressed="false" data-i18n-aria="a11y.languageUk">UA</button>
+            <button class="lang-switch__btn" type="button" data-lang="en" aria-pressed="true" data-i18n-aria="a11y.languageEn">EN</button>
+          </div>
+          <a class="btn btn--primary header-download" href="#" data-play-store data-i18n="hero.ctaPrimary">Get it on Google Play</a>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Menu"
+            data-i18n-aria="a11y.mobileMenu"
+          >
+            <span class="menu-toggle__bars" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="Mobile navigation" data-i18n-aria="a11y.mainNav">
+      <div class="mobile-nav__panel">
+        <a href="#features" data-i18n="navigation.features">Features</a>
+        <a href="#how-it-works" data-i18n="navigation.howItWorks">How it works</a>
+        <a href="#privacy-preview" data-i18n="navigation.privacy">Privacy</a>
+        <a href="#faq" data-i18n="navigation.faq">FAQ</a>
+        <a href="contact.html" data-i18n="navigation.contact">Contact</a>
+        <a href="#" data-play-store data-play-store-label data-i18n="hero.ctaPrimary">Get it on Google Play</a>
+      </div>
+    </nav>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="container hero__grid">
+          <div class="hero__content">
+            <div class="hero__eyebrow">
+              <img src="assets/images/logo.webp" width="24" height="24" alt="" aria-hidden="true" />
+              <span>SafeTube · Android</span>
+            </div>
+            <h1 class="hero__title" data-i18n="hero.title">More content you want. Fewer unwanted recommendations.</h1>
+            <p class="hero__description" data-i18n="hero.description">
+              SafeTube helps hide Russian-language videos and Shorts while keeping video discovery simple and familiar.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#" data-play-store data-i18n="hero.ctaPrimary">Get it on Google Play</a>
+              <a class="btn btn--secondary" href="#features" data-i18n="hero.ctaSecondary">Learn more</a>
+            </div>
+          </div>
+
+          <div class="hero__visual">
+            <figure class="hero__device">
+              <img
+                class="hero__screenshot"
+                src="assets/images/hero-screenshot.webp"
+                width="540"
+                height="1200"
+                alt="Android phone mockup showing the SafeTube interface"
+                data-i18n-alt="a11y.heroPhoneAlt"
+                fetchpriority="high"
+              />
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="section section--alt">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title" data-i18n="features.title">Features</h2>
+            <p class="section__subtitle" data-i18n="features.subtitle">
+              Local filtering that helps you focus on content that matters to you.
+            </p>
+          </div>
+          <div id="features-grid" class="features-grid"></div>
+          <p class="feature-disclaimer" data-i18n="features.disclaimer">
+            Automatic language detection may occasionally be inaccurate, especially for short titles, mixed-language content, or videos with limited textual information.
+          </p>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title" data-i18n="howItWorks.title">How it works</h2>
+            <p class="section__subtitle" data-i18n="howItWorks.subtitle">
+              Three simple steps without changing third-party platform algorithms.
+            </p>
+          </div>
+          <div id="steps-grid" class="steps-grid"></div>
+          <p class="section__note" style="margin-top: 24px" data-i18n="howItWorks.note">
+            SafeTube does not modify third-party platform algorithms or control the content they provide. The app filters content made available to the user.
+          </p>
+        </div>
+      </section>
+
+      <section id="privacy-preview" class="section section--alt">
+        <div class="container">
+          <div class="info-card">
+            <h2 class="section__title" data-i18n="privacySection.title">Privacy</h2>
+            <p data-i18n="privacySection.text">
+              SafeTube aims to minimize personal data processing by the app developer. Core filtering runs on your device. Full details about permissions, WebView usage, voice search, and third-party services are in the Privacy Policy.
+            </p>
+            <p style="margin-top: 20px">
+              <a class="btn btn--secondary" href="privacy.html" data-i18n="privacySection.cta">Read the Privacy Policy</a>
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq" class="section">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title" data-i18n="faq.title">Frequently asked questions</h2>
+          </div>
+          <div id="faq-list" class="faq-list"></div>
+        </div>
+      </section>
+
+      <section id="contact-preview" class="section section--alt">
+        <div class="container">
+          <div class="info-card contact-card">
+            <h2 class="section__title" data-i18n="contact.title">Contact</h2>
+            <p data-i18n="contact.intro">Contact us with questions, suggestions, or reports about technical issues.</p>
+            <p class="contact-card__label" data-i18n="contact.supportLabel">Support email</p>
+            <p class="contact-card__email"><a href="mailto:safetubeua@gmail.com">safetubeua@gmail.com</a></p>
+            <p style="margin-top: 20px">
+              <a
+                class="btn btn--primary"
+                href="mailto:safetubeua@gmail.com?subject=SafeTube%20Support"
+                data-i18n="contact.cta"
+                >Contact support</a
+              >
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <p data-i18n="footer.copyright">© 2026 SafeTube</p>
+          <p class="footer-made" data-i18n="footer.madeIn">Developed in Ukraine</p>
+        </div>
+        <div class="footer-links">
+          <a href="privacy.html" data-i18n="footer.privacy">Privacy Policy</a>
+          <a href="terms.html" data-i18n="footer.terms">Terms of Use</a>
+          <a href="contact.html" data-i18n="footer.contact">Contact</a>
+        </div>
+      </div>
+      <div class="container" style="margin-top: 24px">
+        <p class="footer-disclaimer" data-i18n="footer.disclaimer">
+          SafeTube is an independent application and is not affiliated with, endorsed by, or sponsored by Google LLC or YouTube. YouTube is a trademark of Google LLC.
+        </p>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/init-lang.js"></script>
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>

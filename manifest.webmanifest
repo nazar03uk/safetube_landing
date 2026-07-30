@@ -1,0 +1,28 @@
+{
+  "name": "SafeTube",
+  "short_name": "SafeTube",
+  "description": "Independent Android app for a more comfortable video experience with local content filtering.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fd",
+  "theme_color": "#1e4fd6",
+  "lang": "uk",
+  "icons": [
+    {
+      "src": "assets/images/favicon.webp",
+      "sizes": "48x48",
+      "type": "image/webp"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.webp",
+      "sizes": "180x180",
+      "type": "image/webp"
+    },
+    {
+      "src": "assets/images/app-icon.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any"
+    }
+  ]
+}
