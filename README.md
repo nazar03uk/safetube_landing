@@ -56,6 +56,8 @@ npx --yes serve .
 
 Source icon: `ico.png` in the repository root (1024×1024 PNG).
 
+Hero screenshot source: `hero-screenshot-source.png` (real app capture).
+
 Regenerate optimized WebP assets:
 
 ```bash
@@ -71,10 +73,10 @@ Generated files in `assets/images/`:
 | `favicon.png` | 32×32 | Fallback for older browsers |
 | `apple-touch-icon.webp` | 180×180 | iOS home screen |
 | `app-icon.webp` | 512×512 | Web manifest |
-| `hero-screenshot.webp` | 540×1200 | Hero block (from `110.jpg`, ~52 KB) |
+| `hero-screenshot.webp` | 540×1200 | Hero block (from `hero-screenshot-source.png`, ~98 KB) |
 | `og-image.webp` | 1200×630 | Social sharing preview |
 
-After replacing `ico.png` or `110.jpg`, rerun the script.
+After replacing `ico.png` or `hero-screenshot-source.png`, rerun the script.
 
 ---
 

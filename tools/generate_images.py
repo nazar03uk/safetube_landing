@@ -1,15 +1,19 @@
-"""Generate SafeTube landing page image assets from ico.png and 110.jpg."""
+"""Generate SafeTube landing page image assets from ico.png and hero-screenshot-source.png."""
 
 from __future__ import annotations
 
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[1]
 SOURCE = ROOT / "ico.png"
-SCREENSHOT = ROOT / "110.jpg"
+SCREENSHOT = ROOT / "hero-screenshot-source.png"
 OUT = ROOT / "assets" / "images"
+
+HERO_WIDTH = 540
+HERO_ASPECT = 9 / 20
+STATUS_BAR_CROP = 52
 
 DARK = (26, 29, 38)
 
@@ -39,16 +43,39 @@ def save_png(image: Image.Image, path: Path):
     image.save(path, "PNG", optimize=True)
 
 
-def make_hero_screenshot() -> None:
+def prepare_hero_screenshot(image: Image.Image) -> Image.Image:
+    rgb = image.convert("RGB")
+    width, height = rgb.size
+
+    if height > STATUS_BAR_CROP + 200:
+        rgb = rgb.crop((0, STATUS_BAR_CROP, width, height))
+
+    width, height = rgb.size
+    target_ratio = HERO_ASPECT
+    current_ratio = width / height
+
+    if current_ratio > target_ratio:
+        new_width = round(height * target_ratio)
+        left = (width - new_width) // 2
+        rgb = rgb.crop((left, 0, left + new_width, height))
+    elif current_ratio < target_ratio:
+        new_height = round(width / target_ratio)
+        top = max(0, (height - new_height) // 3)
+        rgb = rgb.crop((0, top, width, min(height, top + new_height)))
+
+    resized = rgb.resize(
+        (HERO_WIDTH, round(HERO_WIDTH / target_ratio)),
+        Image.Resampling.LANCZOS,
+    )
+    return resized.filter(ImageFilter.UnsharpMask(radius=0.6, percent=90, threshold=2))
+
+
+def make_hero_screenshot() -> Image.Image | None:
     if not SCREENSHOT.exists():
-        return
-    image = Image.open(SCREENSHOT).convert("RGB")
-    width, height = image.size
-    max_width = 540
-    if width > max_width:
-        new_height = round(height * max_width / width)
-        image = image.resize((max_width, new_height), Image.Resampling.LANCZOS)
-    save_webp(image, OUT / "hero-screenshot.webp", quality=86)
+        return None
+    image = prepare_hero_screenshot(Image.open(SCREENSHOT))
+    save_webp(image, OUT / "hero-screenshot.webp", quality=88)
+    return image
 
 
 def make_og_image(source: Image.Image) -> Image.Image:
@@ -69,7 +96,7 @@ def make_og_image(source: Image.Image) -> Image.Image:
     draw.text((360, 430), "safetube.dev", fill=(180, 190, 220))
 
     if SCREENSHOT.exists():
-        phone = Image.open(SCREENSHOT).convert("RGB")
+        phone = prepare_hero_screenshot(Image.open(SCREENSHOT))
         phone.thumbnail((260, 560), Image.Resampling.LANCZOS)
         px = 820 + (260 - phone.width) // 2
         py = 70 + (490 - phone.height) // 2

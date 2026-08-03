@@ -198,14 +198,21 @@ const translations = {
           ],
         },
         {
-          title: "4. Дані, які надає користувач",
+          title: "4. Shorts у головній стрічці",
+          paragraphs: [
+            "SafeTube локально приховує блоки Shorts у головній стрічці рекомендацій YouTube, щоб зробити перегляд менш відволікаючим і зручнішим для користувача. Для визначення таких блоків застосунок аналізує метадані інтерфейсу, доступні у вбудованому перегляді, виключно на вашому пристрої.",
+            "Це не вимикає функцію Shorts: вкладка «Shorts» і прямі посилання на Shorts продовжують працювати без змін. Приховування стосується виключно рекомендацій на головній сторінці.",
+          ],
+        },
+        {
+          title: "5. Дані, які надає користувач",
           paragraphs: [
             "Якщо ви надсилаєте лист на safetubeua@gmail.com або відкриваєте зовнішні посилання (наприклад, добровільну підтримку розробника), ви самостійно вирішуєте, яку інформацію передати.",
             "SafeTube не збирає ці дані автоматично через власну серверну інфраструктуру. У поточній версії застосунку немає власного API, серверної аналітики, Firebase Analytics, Crashlytics або Sentry.",
           ],
         },
         {
-          title: "5. Технічні дані та кешування",
+          title: "6. Технічні дані та кешування",
           paragraphs: [
             "SafeTube може тимчасово кешувати результати класифікації контенту в пам'яті застосунку для підвищення продуктивності. Ці тимчасові рішення фільтрації не завантажуються на сервер SafeTube.",
             "Застосунок, Android System WebView, Google Play services і ML Kit також можуть зберігати технічні файли локально, включно з кешем WebView, cookies, local storage, завантаженими мовними моделями та конфігураційними даними.",
@@ -213,7 +220,7 @@ const translations = {
           ],
         },
         {
-          title: "6. Голосовий пошук і доступ до мікрофона",
+          title: "7. Голосовий пошук і доступ до мікрофона",
           paragraphs: [
             "Коли ви активуєте голосовий пошук, SafeTube запитує доступ до мікрофона для запису вашого голосового запиту.",
             "Розпізнавання мовлення може надаватися Android, Google або іншим сервісом розпізнавання мовлення, налаштованим на вашому пристрої. Залежно від обраного сервісу та налаштувань пристрою, аудіо або розпізнаний текст можуть передаватися цьому сервісу для обробки.",
@@ -221,14 +228,14 @@ const translations = {
           ],
         },
         {
-          title: "7. Google ML Kit та сторонні SDK",
+          title: "8. Google ML Kit та сторонні SDK",
           paragraphs: [
             "SafeTube використовує Google ML Kit Translation API, що виконує переклад безпосередньо на пристрої, для перекладу пошукових запитів. Переклад тексту виконується на пристрої після завантаження необхідних мовних моделей.",
             "Google Play services або ML Kit SDK можуть обробляти обмежену інформацію про застосунок, пристрій, установлення, продуктивність або діагностику, як описано в <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\" target=\"_blank\" rel=\"noopener noreferrer\">документації Google щодо розкриття даних ML Kit</a>. SafeTube не використовує цю інформацію для створення рекламних профілів.",
           ],
         },
         {
-          title: "8. YouTube та WebView",
+          title: "9. YouTube та WebView",
           paragraphs: [
             "Коли YouTube завантажується у WebView SafeTube, Google і YouTube можуть отримувати та обробляти IP-адресу, інформацію про пристрій і браузер, cookies, онлайн-ідентифікатори та інші технічні ідентифікатори, інформацію про обліковий запис, пошукові запити, історію переглядів та взаємодію з контентом YouTube.",
             "Ця обробка здійснюється Google і YouTube відповідно до <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Політики конфіденційності Google</a>, <a href=\"https://www.youtube.com/t/terms\" target=\"_blank\" rel=\"noopener noreferrer\">Умов використання YouTube</a> та налаштувань облікового запису. SafeTube не контролює сервери YouTube, рекламні системи, дані облікового запису чи алгоритми рекомендацій.",
@@ -237,63 +244,63 @@ const translations = {
           ],
         },
         {
-          title: "9. Локальне зберігання",
+          title: "10. Локальне зберігання",
           paragraphs: [
             "SafeTube не створює профіль користувача та не веде власну базу облікових записів. Налаштування застосунку та тимчасові технічні дані можуть зберігатися локально на пристрої.",
             "WebView може використовувати DOM storage, cookies та локальні сховища YouTube відповідно до звичайної поведінки вебсайту.",
           ],
         },
         {
-          title: "10. Cookies та локальне сховище сайту",
+          title: "11. Cookies та локальне сховище сайту",
           paragraphs: [
             "Сайт safetube.dev зберігає лише ваш вибір мови в localStorage (ключ safetube_language).",
             "Сайт не використовує рекламні трекери, Meta Pixel або Google Analytics.",
           ],
         },
         {
-          title: "11. Аналітика",
+          title: "12. Аналітика",
           paragraphs: [
             "SafeTube не інтегрує аналітичні або маркетингові SDK з метою відстеження поведінки користувачів розробником SafeTube.",
-            "Окремі сторонні компоненти, зокрема Google Play services і ML Kit, можуть обробляти технічні та діагностичні дані відповідно до власної документації, як зазначено в розділі 7.",
+            "Окремі сторонні компоненти, зокрема Google Play services і ML Kit, можуть обробляти технічні та діагностичні дані відповідно до власної документації, як зазначено в розділі 8.",
           ],
         },
         {
-          title: "12. Реклама",
+          title: "13. Реклама",
           paragraphs: [
             "SafeTube не показує власну рекламу розробника і не містить рекламних SDK.",
             "Реклама, яку показує YouTube у WebView, регулюється політиками YouTube.",
           ],
         },
         {
-          title: "13. Передача даних третім сторонам",
+          title: "14. Передача даних третім сторонам",
           paragraphs: [
             "SafeTube не продає персональні дані користувачів.",
             "Дані можуть оброблятися Google, YouTube, Google Play services та ML Kit під час перегляду контенту, голосового пошуку, перекладу запитів і роботи вбудованого вебконтенту — відповідно до політик цих сервісів.",
           ],
         },
         {
-          title: "14. Зберігання та видалення даних",
+          title: "15. Зберігання та видалення даних",
           paragraphs: [
             "Тимчасові кеші фільтрації зберігаються в пам'яті застосунку під час його роботи.",
             "Видалення SafeTube зазвичай видаляє дані, збережені в приватному сховищі застосунку. Деякі дані, якими окремо керують Android System WebView, Google Play services, Google або YouTube, можуть залишатися відповідно до політик зберігання цих сервісів і налаштувань пристрою або облікового запису.",
           ],
         },
         {
-          title: "15. Безпека",
+          title: "16. Безпека",
           paragraphs: [
             "SafeTube налаштовано на використання захищених HTTPS-з'єднань і не дозволяє незашифрований HTTP-трафік.",
             "Жодна система не може гарантувати абсолютну безпеку, але ми прагнемо мінімізувати обсяг даних, які обробляє SafeTube безпосередньо.",
           ],
         },
         {
-          title: "16. Конфіденційність дітей",
+          title: "17. Конфіденційність дітей",
           paragraphs: [
             "SafeTube призначено для широкої аудиторії і не розроблялося спеціально для дітей молодше 13 років. Діти повинні користуватися відеосервісами лише за участі та під наглядом батьків або законних опікунів там, де це вимагається законом.",
             "SafeTube свідомо не збирає персональні дані дітей через власні механізми.",
           ],
         },
         {
-          title: "17. Права користувача",
+          title: "18. Права користувача",
           paragraphs: [
             "Оскільки SafeTube не веде облікових записів користувачів і не підтримує власну базу персональних даних, ми можемо не мати персональних даних, які можна отримати або видалити за запитом.",
             "Ви можете видалити локально збережені дані SafeTube через налаштування Android або деінсталяцію застосунку. Дані облікового запису Google і YouTube можна керувати через відповідні інструменти конфіденційності Google та YouTube.",
@@ -301,13 +308,13 @@ const translations = {
           ],
         },
         {
-          title: "18. Зміни до політики",
+          title: "19. Зміни до політики",
           paragraphs: [
             "Ми можемо оновлювати цю Політику конфіденційності. Нова редакція буде опублікована на цій сторінці з оновленою датою набрання чинності.",
           ],
         },
         {
-          title: "19. Контактна інформація",
+          title: "20. Контактна інформація",
           paragraphs: [
             "Розробник: Назар Марчук",
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Privacy%20Request\">safetubeua@gmail.com</a>",
@@ -332,87 +339,94 @@ const translations = {
           ],
         },
         {
-          title: "3. Незалежний статус застосунку",
+          title: "3. Shorts у головній стрічці",
+          paragraphs: [
+            "SafeTube приховує блоки Shorts у головній стрічці рекомендацій YouTube, щоб зробити перегляд менш відволікаючим і зручнішим для користувача.",
+            "Це не вимикає функцію Shorts: вкладка «Shorts» і прямі посилання на Shorts продовжують працювати без змін. Приховування стосується виключно рекомендацій на головній сторінці.",
+          ],
+        },
+        {
+          title: "4. Незалежний статус застосунку",
           paragraphs: [
             "SafeTube є незалежним застосунком і не є офіційним продуктом Google LLC або YouTube. Він не пов'язаний, не підтримується та не схвалений Google LLC. YouTube є торговельною маркою Google LLC.",
           ],
         },
         {
-          title: "4. Реклама та монетизація",
+          title: "5. Реклама та монетизація",
           paragraphs: [
             "SafeTube не блокує, не приховує і не пропускає рекламу YouTube. Застосунок не використовує блокувальники реклами та не обходить платні функції, технічні обмеження або механізми монетизації сторонніх сервісів.",
           ],
         },
         {
-          title: "5. Право на використання",
+          title: "6. Право на використання",
           paragraphs: [
             "Користувачу надається обмежене, невиключне, відкличне право використовувати SafeTube лише відповідно до цих Умов.",
           ],
         },
         {
-          title: "6. Дозволене використання",
+          title: "7. Дозволене використання",
           paragraphs: [
             "Ви можете використовувати SafeTube для особистого перегляду відеоконтенту відповідно до чинного законодавства та умов сторонніх сервісів.",
           ],
         },
         {
-          title: "7. Заборонене використання",
+          title: "8. Заборонене використання",
           paragraphs: [
             "Заборонено використовувати SafeTube для порушення законів, зловживання роботою застосунку, обходу технічних обмежень або порушення прав третіх осіб.",
           ],
         },
         {
-          title: "8. Автоматична фільтрація та можливі помилки",
+          title: "9. Автоматична фільтрація та можливі помилки",
           paragraphs: [
             "Рішення фільтрації автоматизовані і можуть бути неточними. SafeTube не гарантує повне приховування або пропуск усього небажаного контенту.",
           ],
         },
         {
-          title: "9. Сторонній контент і сторонні сервіси",
+          title: "10. Сторонній контент і сторонні сервіси",
           paragraphs: [
             "Увесь відеоконтент, який відображається через SafeTube, надається сторонніми сервісами (зокрема YouTube). SafeTube не створює, не редагує та не контролює цей контент.",
             "Зовнішні посилання (email, підтримка розробника) відкриваються лише за вашим вибором.",
           ],
         },
         {
-          title: "10. Інтелектуальна власність",
+          title: "11. Інтелектуальна власність",
           paragraphs: [
             "SafeTube, його дизайн і код належать розробникам SafeTube, якщо не зазначено інше. Торгові марки третіх осіб належать їхнім власникам.",
           ],
         },
         {
-          title: "11. Відсутність гарантії безперервної роботи",
+          title: "12. Відсутність гарантії безперервної роботи",
           paragraphs: [
             "SafeTube надається «як є». Ми не гарантуємо безперервну роботу застосунку, доступність сторонніх сервісів або відсутність помилок під час роботи функцій фільтрації.",
           ],
         },
         {
-          title: "12. Обмеження відповідальності",
+          title: "13. Обмеження відповідальності",
           paragraphs: [
             "У межах, дозволених чинним законодавством, розробники SafeTube не несуть відповідальності за будь-які непрямі, випадкові, спеціальні або похідні збитки, пов'язані з використанням або неможливістю використання застосунку.",
           ],
         },
         {
-          title: "13. Зміни функціональності",
+          title: "14. Зміни функціональності",
           paragraphs: [
             "Ми можемо змінювати, додавати або прибирати функції SafeTube без попереднього повідомлення.",
           ],
         },
         {
-          title: "14. Припинення підтримки",
+          title: "15. Припинення підтримки",
           paragraphs: [
             "Ми можемо припинити підтримку або публікацію SafeTube у будь-який час.",
           ],
         },
         {
-          title: "15. Зміни до умов",
+          title: "16. Зміни до умов",
           paragraphs: [
             "Ми можемо оновлювати ці Умови використання. Оновлена редакція набирає чинності з моменту її публікації на сайті SafeTube.",
             "Актуальна версія завжди доступна на <a href=\"https://safetube.dev/terms.html\">safetube.dev/terms.html</a>.",
           ],
         },
         {
-          title: "16. Контактна інформація",
+          title: "17. Контактна інформація",
           paragraphs: [
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Support\">safetubeua@gmail.com</a>",
             "Вебсайт: <a href=\"https://safetube.dev\">safetube.dev</a>",
@@ -622,14 +636,21 @@ const translations = {
           ],
         },
         {
-          title: "4. Data you provide",
+          title: "4. Shorts on the home feed",
+          paragraphs: [
+            "SafeTube locally hides Shorts blocks in YouTube's main recommendation feed to make browsing less distracting and more convenient. To identify such blocks, the app analyzes interface metadata available in the embedded view exclusively on your device.",
+            "This does not disable Shorts: the Shorts tab and direct Shorts links continue to work unchanged. Hiding applies exclusively to recommendations on the home page.",
+          ],
+        },
+        {
+          title: "5. Data you provide",
           paragraphs: [
             "If you email safetubeua@gmail.com or open external links (such as optional developer support), you decide what information to share.",
             "SafeTube does not automatically collect that information through its own server infrastructure. The current app version does not include its own API, server-side analytics, Firebase Analytics, Crashlytics, or Sentry.",
           ],
         },
         {
-          title: "5. Technical data and caching",
+          title: "6. Technical data and caching",
           paragraphs: [
             "SafeTube may temporarily cache content classification results in application memory to improve performance. These temporary filter decisions are not uploaded to a SafeTube-operated server.",
             "The application, Android System WebView, Google Play services, and ML Kit may also store technical files locally, including WebView cache, cookies, local storage, downloaded language models, and application configuration data.",
@@ -637,7 +658,7 @@ const translations = {
           ],
         },
         {
-          title: "6. Voice search and microphone access",
+          title: "7. Voice search and microphone access",
           paragraphs: [
             "When you activate voice search, SafeTube requests access to the microphone to capture your spoken query.",
             "Speech recognition may be provided by Android, Google, or another speech-recognition service configured on your device. Depending on the selected service and device settings, audio or recognized text may be transmitted to that service for processing.",
@@ -645,14 +666,14 @@ const translations = {
           ],
         },
         {
-          title: "7. Google ML Kit and third-party SDKs",
+          title: "8. Google ML Kit and third-party SDKs",
           paragraphs: [
             "SafeTube uses Google ML Kit Translation API with on-device translation for search query translation. Text translation is performed on the device after the required language models have been downloaded.",
             "Google Play services or the ML Kit SDK may process limited app, device, installation, performance, or diagnostic information as described in <a href=\"https://developers.google.com/ml-kit/android-data-disclosure\" target=\"_blank\" rel=\"noopener noreferrer\">Google's ML Kit data disclosure documentation</a>. SafeTube does not use this information to build advertising profiles.",
           ],
         },
         {
-          title: "8. YouTube and WebView",
+          title: "9. YouTube and WebView",
           paragraphs: [
             "When YouTube is loaded inside SafeTube's WebView, Google and YouTube may receive and process your IP address, device and browser information, cookies, online identifiers and other technical identifiers, account information, search queries, viewing activity, and interactions with YouTube content.",
             "This processing is performed by Google and YouTube under the <a href=\"https://policies.google.com/privacy\" target=\"_blank\" rel=\"noopener noreferrer\">Google Privacy Policy</a>, <a href=\"https://www.youtube.com/t/terms\" target=\"_blank\" rel=\"noopener noreferrer\">YouTube Terms of Service</a>, and your account settings. SafeTube does not control YouTube's servers, advertising systems, account data, or recommendation algorithms.",
@@ -661,63 +682,63 @@ const translations = {
           ],
         },
         {
-          title: "9. Local storage",
+          title: "10. Local storage",
           paragraphs: [
             "SafeTube does not create a user profile or maintain its own account database. Application settings and temporary technical data may be stored locally on the device.",
             "The WebView may use DOM storage, cookies, and YouTube local storage according to normal website behavior.",
           ],
         },
         {
-          title: "10. Website cookies and local storage",
+          title: "11. Website cookies and local storage",
           paragraphs: [
             "The safetube.dev website stores only your language choice in localStorage (safetube_language key).",
             "This website does not use ad trackers, Meta Pixel, or Google Analytics.",
           ],
         },
         {
-          title: "11. Analytics",
+          title: "12. Analytics",
           paragraphs: [
             "SafeTube does not integrate analytics or marketing SDKs for the purpose of tracking user behavior by the SafeTube developer.",
-            "Certain third-party components, including Google Play services and ML Kit, may process technical and diagnostic data under their own documentation, as described in Section 7.",
+            "Certain third-party components, including Google Play services and ML Kit, may process technical and diagnostic data under their own documentation, as described in Section 8.",
           ],
         },
         {
-          title: "12. Advertising",
+          title: "13. Advertising",
           paragraphs: [
             "SafeTube does not show developer-owned advertising and includes no ad SDKs.",
             "Advertising shown by YouTube inside the WebView is governed by YouTube policies.",
           ],
         },
         {
-          title: "13. Data sharing with third parties",
+          title: "14. Data sharing with third parties",
           paragraphs: [
             "SafeTube does not sell user personal data.",
             "Data may be processed by Google, YouTube, Google Play services, and ML Kit during content browsing, voice search, query translation, and embedded web content use, in accordance with those services' policies.",
           ],
         },
         {
-          title: "14. Data retention and deletion",
+          title: "15. Data retention and deletion",
           paragraphs: [
             "Temporary filter caches are kept in application memory while the app is running.",
             "Uninstalling SafeTube normally removes data stored in the app's private storage. Some data managed separately by Android System WebView, Google Play services, Google, or YouTube may remain subject to those services' retention policies and the user's device or account settings.",
           ],
         },
         {
-          title: "15. Security",
+          title: "16. Security",
           paragraphs: [
             "SafeTube is configured to use secure HTTPS connections and does not allow unencrypted HTTP traffic.",
             "No system can guarantee absolute security, but we aim to minimize the amount of data processed directly by SafeTube.",
           ],
         },
         {
-          title: "16. Children's privacy",
+          title: "17. Children's privacy",
           paragraphs: [
             "SafeTube is intended for a general audience and is not specifically designed or marketed for children under 13. Children should use video services only with the involvement and supervision of a parent or legal guardian where required.",
             "SafeTube does not knowingly collect children's personal data through its own mechanisms.",
           ],
         },
         {
-          title: "17. Your rights",
+          title: "18. Your rights",
           paragraphs: [
             "Because SafeTube does not maintain user accounts or a personal-data database, we may not possess personal data that can be retrieved or deleted in response to a request.",
             "You may remove SafeTube's locally stored application data through Android settings or by uninstalling the app. You can manage Google and YouTube account data through the relevant Google account and YouTube privacy controls.",
@@ -725,13 +746,13 @@ const translations = {
           ],
         },
         {
-          title: "18. Changes to this policy",
+          title: "19. Changes to this policy",
           paragraphs: [
             "We may update this Privacy Policy. The revised version will be published on this page with an updated effective date.",
           ],
         },
         {
-          title: "19. Contact information",
+          title: "20. Contact information",
           paragraphs: [
             "Developer: Nazar Marchuk",
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Privacy%20Request\">safetubeua@gmail.com</a>",
@@ -756,87 +777,94 @@ const translations = {
           ],
         },
         {
-          title: "3. Independent app status",
+          title: "3. Shorts on the home feed",
+          paragraphs: [
+            "SafeTube hides Shorts blocks in YouTube's main recommendation feed to make browsing less distracting and more convenient.",
+            "This does not disable Shorts: the Shorts tab and direct Shorts links continue to work unchanged. Hiding applies exclusively to recommendations on the home page.",
+          ],
+        },
+        {
+          title: "4. Independent app status",
           paragraphs: [
             "SafeTube is an independent application and is not an official product of Google LLC or YouTube. It is not affiliated with, endorsed by, or sponsored by Google LLC. YouTube is a trademark of Google LLC.",
           ],
         },
         {
-          title: "4. Advertising and monetization",
+          title: "5. Advertising and monetization",
           paragraphs: [
             "SafeTube does not block, hide, or skip YouTube ads. The app does not use ad blockers and does not bypass paid features, technical restrictions, or monetization mechanisms of third-party services.",
           ],
         },
         {
-          title: "5. Right to use",
+          title: "6. Right to use",
           paragraphs: [
             "You are granted a limited, non-exclusive, revocable right to use SafeTube only in accordance with these Terms.",
           ],
         },
         {
-          title: "6. Permitted use",
+          title: "7. Permitted use",
           paragraphs: [
             "You may use SafeTube for personal video browsing in compliance with applicable laws and third-party service terms.",
           ],
         },
         {
-          title: "7. Prohibited use",
+          title: "8. Prohibited use",
           paragraphs: [
             "You may not use SafeTube to break laws, misuse the app, bypass technical limits, or infringe third-party rights.",
           ],
         },
         {
-          title: "8. Automated filtering and possible errors",
+          title: "9. Automated filtering and possible errors",
           paragraphs: [
             "Filtering decisions are automated and may be inaccurate. SafeTube does not guarantee complete hiding or skipping of all unwanted content.",
           ],
         },
         {
-          title: "9. Third-party content and services",
+          title: "10. Third-party content and services",
           paragraphs: [
             "All video content displayed through SafeTube is provided by third-party services (including YouTube). SafeTube does not create, edit, or control that content.",
             "External links (email, developer support) open only when you choose them.",
           ],
         },
         {
-          title: "10. Intellectual property",
+          title: "11. Intellectual property",
           paragraphs: [
             "SafeTube, its design, and code belong to the SafeTube developers unless otherwise stated. Third-party trademarks belong to their owners.",
           ],
         },
         {
-          title: "11. No uptime guarantee",
+          title: "12. No uptime guarantee",
           paragraphs: [
             "SafeTube is provided \"as is\". We do not guarantee uninterrupted app operation, availability of third-party services, or error-free filtering features.",
           ],
         },
         {
-          title: "12. Limitation of liability",
+          title: "13. Limitation of liability",
           paragraphs: [
             "To the extent permitted by applicable law, the developers of SafeTube are not liable for any indirect, incidental, special, or consequential damages related to the use of or inability to use the app.",
           ],
         },
         {
-          title: "13. Changes to functionality",
+          title: "14. Changes to functionality",
           paragraphs: [
             "We may change, add, or remove SafeTube features without prior notice.",
           ],
         },
         {
-          title: "14. End of support",
+          title: "15. End of support",
           paragraphs: [
             "We may stop supporting or distributing SafeTube at any time.",
           ],
         },
         {
-          title: "15. Changes to these terms",
+          title: "16. Changes to these terms",
           paragraphs: [
             "We may update these Terms of Use. The updated version takes effect when it is published on the SafeTube website.",
             "The current version is always available at <a href=\"https://safetube.dev/terms.html\">safetube.dev/terms.html</a>.",
           ],
         },
         {
-          title: "16. Contact information",
+          title: "17. Contact information",
           paragraphs: [
             "Email: <a href=\"mailto:safetubeua@gmail.com?subject=SafeTube%20Support\">safetubeua@gmail.com</a>",
             "Website: <a href=\"https://safetube.dev\">safetube.dev</a>",
